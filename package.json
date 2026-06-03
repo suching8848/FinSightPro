@@ -1,0 +1,37 @@
+{
+  "id": "finsight-pro",
+  "name": "finsight-pro",
+  "displayName": "FinSight Pro",
+  "version": "1.0.0",
+  "description": "高级个人财务管理应用 — uni-app 跨平台 App",
+  "scripts": {
+    "dev:h5": "uni"
+  },
+  "keywords": ["uni-app", "finance", "FinSight"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {},
+  "engines": {
+    "HBuilderX": "^3.1.0",
+    "uni-app": "^4.03"
+  },
+  "uni-app": {
+    "scripts": {
+      "h5": {
+        "title": "H5 开发调试",
+        "env": {
+          "UNI_PLATFORM": "h5"
+        }
+      },
+      "android": {
+        "title": "Android APK",
+        "env": {
+          "UNI_PLATFORM": "app-plus"
+        },
+        "define": {
+          "APP-PLUS": true
+        }
+      }
+    }
+  }
+}

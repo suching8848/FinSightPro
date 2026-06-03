@@ -1,0 +1,65 @@
+{
+  "pages": [
+    {
+      "path": "pages/home/home",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "FinSight Pro"
+      }
+    },
+    {
+      "path": "pages/record/record",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "记一笔"
+      }
+    },
+    {
+      "path": "pages/analytics/analytics",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "分析"
+      }
+    },
+    {
+      "path": "pages/profile/profile",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "我的"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "white",
+    "navigationBarTitleText": "FinSight Pro",
+    "navigationBarBackgroundColor": "#0b1020",
+    "backgroundColor": "#0b1020"
+  },
+  "topWindow": false,
+  "leftWindow": false,
+  "rightWindow": false,
+  "tabBar": {
+    "color": "#8b93a7",
+    "selectedColor": "#ffffff",
+    "backgroundColor": "#111827",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/home/home",
+        "text": "首页"
+      },
+      {
+        "pagePath": "pages/record/record",
+        "text": "记账"
+      },
+      {
+        "pagePath": "pages/analytics/analytics",
+        "text": "分析"
+      },
+      {
+        "pagePath": "pages/profile/profile",
+        "text": "我的"
+      }
+    ]
+  }
+}
